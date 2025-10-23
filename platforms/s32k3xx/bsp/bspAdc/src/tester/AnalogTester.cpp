@@ -1,21 +1,17 @@
 // Copyright 2024 Accenture.
-
 #include "tester/AnalogTester.h"
-
 #include "bsp/adc/AnalogInput.h"
 #include "bsp/adc/AnalogInputScale.h"
 #include "util/format/SharedStringWriter.h"
-
 namespace bios
 {
-
 using namespace ::util::command;
 using namespace ::util::format;
 using namespace ::util::stream;
 
 DEFINE_COMMAND_GROUP_GET_INFO_BEGIN(AnalogTester, "adc", "Adc Console")
 COMMAND_GROUP_COMMAND(1U, "all", "Print All Adc")
-COMMAND_GROUP_COMMAND(2U, "get", "startChannel ChannelNr [stopChannel ChannelNr]")
+COMMAND_GROUP_COMMAND(2U, "get", "start Channel ChannelNr [stopChannel ChannelNr]")
 COMMAND_GROUP_COMMAND(3U, "allx", "all scaled adc")
 DEFINE_COMMAND_GROUP_GET_INFO_END;
 
