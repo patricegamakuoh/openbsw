@@ -1,6 +1,5 @@
 import can
 
-
 def test_canListener(target_session):
     assert target_session.capserial().wait_for_boot_complete()
 
